@@ -14,6 +14,6 @@ It is important to check the status beforehand as it shows you any files that ha
 any new commits, and allows you to check which branch you are on.
 
 In order to do this the command *git status* is used as will display something like this:
-![Screenshot of assignmentone.py](screenshot1.png)
+![Screenshot of assignmentone.py](Screenshot1.png)
 
 
