@@ -124,6 +124,11 @@ git pull origin main
 ```
 Once these changes have been made you have the option to delete your branch.
 
+**What is a .gitignore?**
+A .gitignore file is a file which contains folders that should not be added and tracked in the remote repository. This prevents any private and temporary files from being added and keeps the remote repository from having irrelavent files, maintaining a tidy repository.
+
+**What is a requirements.txt**
+
 
 
 
