@@ -47,7 +47,7 @@ git switch -c branch-name
 git switch branch-name       # or
 git checkout branch-name
 ```
-When creating a branch it is important to check which directory and branch you are on,so you create a branch in the right area.
+When creating a branch it is important to check which directory and branch you are on, so that you create a branch in the right area.
 Once created it is important to know how to switch branches in order to add files and information to the correct branches.
 
 These screenshots demonstrate what it looks like when *git branch*, *git checkout -b*, and *git switch* are used:
@@ -58,22 +58,22 @@ These screenshots demonstrate what it looks like when *git branch*, *git checkou
 
 **Adding files to a branch**
 
-When you add files, it is used to stage files so they are ready to be committed. You are able to add specific files, or you can add all the files in a branch using the following commands:
+Files are added to be committed. You are able to add specific files, or you can add all the files in a branch using the following commands:
 
 ```
 # Adding a specific file 
 git add filename
 
 # Adding multiple files 
-git add filename1 filename 2
+git add filename1 filename2
 
 # Add all the files in a branch 
-git add.
+git add .
 ```
 
 **Adding commits with meaningful messages**
 
-Once files have been staged, the next step is to commit which creates a snapshot of the file in that point in time. Doing this also allows you to revert to previous versions and allows you to create a history of your work. You can do this with the following commands:
+Once files have been staged, the next step is to commit which creates a snapshot of the file in that point in time. Doing this also allows you to look back at previous versions and creates a history of your work. You can do this with the following commands:
 
 ```
 # Commit staged file with meaningful message 
@@ -91,8 +91,8 @@ This screenshot shows that I have added a README.md file and a Screenshot3.png f
 Pull requests enable you to propose changes in between branches which give collaborators the opportunity to review and approve the changes before merging it into the main branch.
 
 1. Go into your repository on GitHub and select the correct branch.
-2. Click the *compare & pull request* button one the correct branch has been selected.
-3. Once clicked add a title and description and click pull request.
+2. Click the *compare & pull request* button.
+3. Once clicked, add a title and description and click pull request.
 4. Once created, reviews can be carried out by collaborators, and merging and deploying to the main branch can be done.
 
 The screenshots below demonstrates the steps:
@@ -104,7 +104,7 @@ The screenshots below demonstrates the steps:
 
 **Merging and deploying to the main branch**
 
-Once pull requests are completed and reviews have been carried out merging allows you to merge those changes onto your main branch.
+Once pull requests are completed and reviews have been carried out, you are able to merge those changes onto your main branch.
 
 1. Click *merge pull request* 
 2. Confirm merge 
@@ -125,9 +125,20 @@ git pull origin main
 Once these changes have been made you have the option to delete your branch.
 
 **What is a .gitignore?**
-A .gitignore file is a file which contains folders that should not be added and tracked in the remote repository. This prevents any private and temporary files from being added and keeps the remote repository from having irrelavent files, maintaining a tidy repository.
 
-**What is a requirements.txt**
+A .gitignore file is a file which contains folders that should not be added and tracked in the remote repository. This prevents any private and temporary files from being added and keeps the remote repository from having irrelevant files, maintaining a tidy repository.
+
+*Some examples could include*
+- .idea/
+- pycache/
+
+**What is a requirements.txt?**
+
+A requirements.txt file contains a list of libraries your project uses. This makes it easier as you have a list all in one place, which allows you to install the same libraries when multiple people are working on the same project. 
+
+*Some examples could include*
+- pandas
+- numpy 
 
 
 
