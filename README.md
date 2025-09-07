@@ -1,11 +1,11 @@
 # Assignment 1 
-## Git and Github 
+## Git and GitHub 
 
 My name is Wania Munir and a little bit about me is that I enjoy coding and learning about new things especially when 
 it comes to technology. I have completed the CFG Mooc sprint course for python coding. 
 
 
-In this assignment I use Github to create a remote repository, a README.md file using git and its commands. I also 
+In this assignment I use GitHub to create a remote repository, a README.md file using git and its commands. I also 
 create branches, check the status, add files to the branch, add commits, open pull requests and merge and deploy to my 
 main branch. In this README.md document I will also explain what a .gitignore and a requirements.txt file is. 
 
@@ -50,7 +50,15 @@ git checkout branch-name
 When creating a branch it is important to check which directory and branch you are on,so you create a branch in the right area.
 Once created it is important to know how to switch branches in order to add files and information to the correct branches.
 
-This screenshot demonstrates what it looks like when *git branch*, *git checkout -b*, and *git switch* are used:
+These screenshots demonstrate what it looks like when *git branch*, *git checkout -b*, and *git switch* are used:
 
 ![Screenshot of assignmentone.py](Screenshot2.png)
+
+![Screenshot of assignmentone.py](Screenshot3.png)
+
+**Adding files to a branch**
+
+
+
+
 
