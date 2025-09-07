@@ -90,5 +90,42 @@ This screenshot shows that I have added a README.md file and a Screenshot3.png f
 
 Pull requests enable you to propose changes in between branches which give collaborators the opportunity to review and approve the changes before merging it into the main branch.
 
+1. Go into your repository on GitHub and select the correct branch.
+2. Click the *compare & pull request* button one the correct branch has been selected.
+3. Once clicked add a title and description and click pull request.
+4. Once created, reviews can be carried out by collaborators, and merging and deploying to the main branch can be done.
+
+The screenshots below demonstrates the steps:
+1. ![Screenshot of assignmentone.py](Screenshot5.png)
+
+2. ![Screenshot of assignmentone.py](Screenshot7.png)
+
+3. ![Screenshot of assignmentone.py](Screenshot8.png)
+
+**Merging and deploying to the main branch**
+
+Once pull requests are completed and reviews have been carried out merging allows you to merge those changes onto your main branch.
+
+1. Click *merge pull request* 
+2. Confirm merge 
+
+You should see something like this:
+
+![Screenshot of assignmentone.py](Screenshot6.png)
+
+Once merged, you need to make changes to your local repository with the following commands:
+
+```
+# Switch to main
+git switch main 
+
+# Update local repository with merges
+git pull origin main
+```
+Once these changes have been made you have the option to delete your branch.
+
+
+
+
 
 
