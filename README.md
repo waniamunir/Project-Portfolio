@@ -58,7 +58,37 @@ These screenshots demonstrate what it looks like when *git branch*, *git checkou
 
 **Adding files to a branch**
 
+When you add files, it is used to stage files so they are ready to be committed. You are able to add specific files, or you can add all the files in a branch using the following commands:
 
+```
+# Adding a specific file 
+git add filename
+
+# Adding multiple files 
+git add filename1 filename 2
+
+# Add all the files in a branch 
+git add.
+```
+
+**Adding commits with meaningful messages**
+
+Once files have been staged, the next step is to commit which creates a snapshot of the file in that point in time. Doing this also allows you to revert to previous versions and allows you to create a history of your work. You can do this with the following commands:
+
+```
+# Commit staged file with meaningful message 
+git commit -m "meaningful message"
+```
+
+When these commands are used it will display something like this:
+
+![Screenshot of assignmentone.py](Screenshot4.png)
+
+This screenshot shows that I have added a README.md file and a Screenshot3.png file to be staged, and have committed those stages with a meaningful message so the next time I look back at it, I am aware why that commit was made.
+
+**Opening a pull request**
+
+Pull requests enable you to propose changes in between branches which give collaborators the opportunity to review and approve the changes before merging it into the main branch.
 
 
 
