@@ -21,7 +21,7 @@ git status
 
 When *git status* is used as will display something like this:
 
-![Screenshot of assignmentone.py](Screenshot1.png)
+![Screenshot of assignmentone.py](Screenshots/Screenshot1.png)
 
 This screenshot shows me any files that have not been staged for commits and any untracked files. Git status is useful 
 when checking if any files have been changed, added or ignored. 
@@ -52,9 +52,9 @@ Once created it is important to know how to switch branches in order to add file
 
 These screenshots demonstrate what it looks like when *git branch*, *git checkout -b*, and *git switch* are used:
 
-![Screenshot of assignmentone.py](Screenshot2.png)
+![Screenshot of assignmentone.py](Screenshots/Screenshot2.png)
 
-![Screenshot of assignmentone.py](Screenshot3.png)
+![Screenshot of assignmentone.py](Screenshots/Screenshot3.png)
 
 **Adding files to a branch**
 
@@ -82,7 +82,7 @@ git commit -m "meaningful message"
 
 When these commands are used it will display something like this:
 
-![Screenshot of assignmentone.py](Screenshot4.png)
+![Screenshot of assignmentone.py](Screenshots/Screenshot4.png)
 
 This screenshot shows that I have added a README.md file and a Screenshot3.png file to be staged, and have committed those stages with a meaningful message so the next time I look back at it, I am aware why that commit was made.
 
@@ -96,11 +96,11 @@ Pull requests enable you to propose changes in between branches which give colla
 4. Once created, reviews can be carried out by collaborators, and merging and deploying to the main branch can be done.
 
 The screenshots below demonstrates the steps:
-1. ![Screenshot of assignmentone.py](Screenshot5.png)
+1. ![Screenshot of assignmentone.py](Screenshots/Screenshot5.png)
 
-2. ![Screenshot of assignmentone.py](Screenshot7.png)
+2. ![Screenshot of assignmentone.py](Screenshots/Screenshot7.png)
 
-3. ![Screenshot of assignmentone.py](Screenshot8.png)
+3. ![Screenshot of assignmentone.py](Screenshots/Screenshot8.png)
 
 **Merging and deploying to the main branch**
 
@@ -111,7 +111,7 @@ Once pull requests are completed and reviews have been carried out, you are able
 
 You should see something like this:
 
-![Screenshot of assignmentone.py](Screenshot6.png)
+![Screenshot of assignmentone.py](Screenshots/Screenshot6.png)
 
 Once merged, you need to make changes to your local repository with the following commands:
 
