@@ -1,0 +1,3 @@
+HOST = "localhost"
+USER = USER
+PASSWORD = PASSWORD
